@@ -1,13 +1,52 @@
 {
   "headers": [
     {
-      "source": "/(logo\\.gif|favicon\\.png|favicon\\.ico|apple-touch-icon\\.png)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ],
+      "source": "/(logo\\.gif|favicon\\.png|favicon\\.ico|apple-touch-icon\\.png)"
+    },
+    {
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://blukutuk-store-admin.vercel.app https://www.google.com; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com; frame-ancestors 'self'; upgrade-insecure-requests"
+        }
+      ],
+      "source": "/(.*)"
     }
   ],
   "rewrites": [
-    { "source": "/api/public/:path*", "destination": "http://167.99.229.51:2435/api/public/:path*" },
-    { "source": "/", "destination": "/blukutuk3-store.html" },
-    { "source": "/((?!api(?:/|$)|privasi\\.html$|favicon\\.ico$|favicon\\.png$|apple-touch-icon\\.png$|robots\\.txt$|sitemap\\.xml$|blukutuk3-store\\.html$|index\\.html$)[^/]+)", "destination": "/blukutuk3-store.html" }
+    {
+      "destination": "http://167.99.229.51:2435/api/public/:path*",
+      "source": "/api/public/:path*"
+    },
+    {
+      "destination": "/blukutuk3-store.html",
+      "source": "/"
+    },
+    {
+      "destination": "/blukutuk3-store.html",
+      "source": "/((?!api(?:/|$)|privasi\\.html$|favicon\\.ico$|favicon\\.png$|apple-touch-icon\\.png$|robots\\.txt$|sitemap\\.xml$|blukutuk3-store\\.html$|index\\.html$)[^/]+)"
+    }
   ]
 }
