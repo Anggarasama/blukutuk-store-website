@@ -1,4 +1,10 @@
 {
+  "headers": [
+    {
+      "source": "/(logo\\.gif|favicon\\.png|favicon\\.ico|apple-touch-icon\\.png)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ],
   "rewrites": [
     { "source": "/api/public/:path*", "destination": "http://167.99.229.51:2435/api/public/:path*" },
     { "source": "/", "destination": "/blukutuk3-store.html" },
