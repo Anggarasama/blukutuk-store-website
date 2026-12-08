@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/blukutuk3-store.html" }
+  ]
+}
+
+
+
