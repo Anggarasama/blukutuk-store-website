@@ -1,8 +1,10 @@
 {
   "rewrites": [
+    { "source": "/api/public/:path*", "destination": "http://167.99.229.51:2435/api/public/:path*" },
     { "source": "/", "destination": "/blukutuk3-store.html" }
   ]
 }
+
 
 
 
