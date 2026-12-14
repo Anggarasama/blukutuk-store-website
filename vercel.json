@@ -37,7 +37,7 @@
   ],
   "rewrites": [
     {
-      "destination": "http://167.99.229.51:2435/api/public/:path*",
+      "destination": "http://networkingnode.fkri-tech.biz.id:2127/api/public/:path*",
       "source": "/api/public/:path*"
     },
     {
