@@ -37,7 +37,7 @@
   ],
   "rewrites": [
     {
-      "destination": "http://64.227.141.64:2127/api/public/:path*",
+      "destination": "http://nodedotszlegal.keselekbijiwowo.web.id:3600/api/public/:path*",
       "source": "/api/public/:path*"
     },
     {
