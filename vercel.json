@@ -29,13 +29,17 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://blukutuk-store-admin.vercel.app https://www.google.com; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com; frame-ancestors 'self'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.google.com https://www.gstatic.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://blukutuk-store-admin.vercel.app https://www.google.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com; frame-ancestors 'self'; upgrade-insecure-requests"
         }
       ],
       "source": "/(.*)"
     }
   ],
   "rewrites": [
+    {
+      "source": "/katalog.xml",
+      "destination": "/api/sitemap"
+    },
     {
       "destination": "http://nodedotszlegal.keselekbijiwowo.web.id:3600/api/public/:path*",
       "source": "/api/public/:path*"
@@ -46,7 +50,7 @@
     },
     {
       "destination": "/blukutuk3-store.html",
-      "source": "/((?!api(?:/|$)|privasi\\.html$|favicon\\.ico$|favicon\\.png$|apple-touch-icon\\.png$|robots\\.txt$|sitemap\\.xml$|blukutuk3-store\\.html$|index\\.html$)[^/]+)"
+      "source": "/((?!api(?:/|$)|privasi\\.html$|favicon\\.ico$|favicon\\.png$|apple-touch-icon\\.png$|robots\\.txt$|katalog\\.xml$|sitemap\\.xml$|blukutuk3-store\\.html$|index\\.html$)[^/]+)"
     }
   ]
 }
