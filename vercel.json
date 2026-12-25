@@ -45,7 +45,7 @@
       "source": "/api/public/:path*"
     },
     {
-      "source": "/:productSlug(alight-motion|capcut-pro|canva-pro|capcut-kosongan|followers-instagram-indonesia|instagram-followers-indonesia|meitu|microsoft-office-365-plus-1-year|muse-ai|panel-pterodactyl-v3|prime-video|tiktok-indonesian-followers|tiktok-likes-indonesian-max-10k-refill-30-days|tiktok-views-max-200m|followers-saluran-whatsapp|x-followers-indonesian-by-buzzer-max-1k-no-refill|youtube-premium|vsco|hotmail|link-adobe-express-1-year|chatgpt|spotify|picsart|duolingo|scribd|apple-tv|beautyplus|chrunchyroll|apple-music|shopee-vip|ilovepdf|akrab-xl-v1|akrab-xl-v2|akrab-xl-v3|akrab-xl-ark|axis-data|masa-aktif-xl|masa-aktif-axis|masa-aktif-indosat|masa-aktif-telkomsel|masa-aktif-tri|token-pln)",
+      "source": "/:productSlug(produk|bantuan|alight-motion|capcut-pro|canva-pro|capcut-kosongan|followers-instagram-indonesia|instagram-followers-indonesia|meitu|microsoft-office-365-plus-1-year|muse-ai|panel-pterodactyl-v3|prime-video|tiktok-indonesian-followers|tiktok-likes-indonesian-max-10k-refill-30-days|tiktok-views-max-200m|followers-saluran-whatsapp|x-followers-indonesian-by-buzzer-max-1k-no-refill|youtube-premium|vsco|hotmail|link-adobe-express-1-year|chatgpt|spotify|picsart|duolingo|scribd|apple-tv|beautyplus|chrunchyroll|apple-music|shopee-vip|ilovepdf|akrab-xl-v1|akrab-xl-v2|akrab-xl-v3|akrab-xl-ark|axis-data|masa-aktif-xl|masa-aktif-axis|masa-aktif-indosat|masa-aktif-telkomsel|masa-aktif-tri|token-pln)",
       "destination": "/api/product-page?productSlug=:productSlug"
     },
     {
