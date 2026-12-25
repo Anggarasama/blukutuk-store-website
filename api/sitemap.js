@@ -7,7 +7,7 @@ module.exports = async function sitemap(req,res) {
     const response = await fetch('https://blukutuk-store-admin.vercel.app/api/public/catalog', {signal:AbortSignal.timeout(7500)});
     if (!response.ok) throw Error('catalog');
     const { products } = await response.json();
-    const paths = new Set(['/', '/bantuan']);
+    const paths = new Set(['/', '/bantuan', '/panduan/belanja.html']);
     const visible = x => x && x.enabled !== false && x.enabled !== 0;
     for (const p of products) {
       if (!visible(p) || !p.variants?.some(visible) || [true,1,'1'].includes(p.maintenance)) continue;
@@ -16,7 +16,7 @@ module.exports = async function sitemap(req,res) {
       paths.add('/'+id);
       if(category) paths.add('/kategori-'+category);
     }
-    if (paths.size<=2) throw Error('empty');
+    if (paths.size<=3) throw Error('empty');
     const xml = [...paths].map(path=>'<url><loc>'+origin+path+'</loc></url>').join('\n');
     res.setHeader('Cache-Control','public, max-age=60, s-maxage=900, stale-while-revalidate=3600');
     res.setHeader('Content-Type','application/xml; charset=utf-8');
