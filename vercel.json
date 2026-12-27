@@ -33,9 +33,58 @@
         }
       ],
       "source": "/(.*)"
+    },
+    {
+      "source": "/claims/history",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/login",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/payment-gateway",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/cek-pesanan",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/unlink",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ],
   "rewrites": [
+    {
+      "source": "/claims/history",
+      "destination": "/blukutuk3-store.html"
+    },
     {
       "source": "/katalog.xml",
       "destination": "/api/sitemap"
@@ -61,5 +110,17 @@
     "api/product-page.js": {
       "includeFiles": "blukutuk3-store.html"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/products",
+      "destination": "/produk",
+      "permanent": true
+    },
+    {
+      "source": "/help",
+      "destination": "/bantuan",
+      "permanent": true
+    }
+  ]
 }
